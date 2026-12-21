@@ -1,0 +1,26 @@
+{
+ "skill": "48b56b1a.afae7cff",
+ "harness": "1.1",
+ "name": "Szókártyák",
+ "prompt": "Szókártyák ugyanabban a designban, mint a naptár widgetem (fekete, ASCII-háttér): napi szinten random dobáljon be szavakat, egy beállítás menüben kiválaszthassam a nyelvet (angol magas szintű szavak, német B2–C1 szint, spanyol kezdő–haladó); lehessen visszanézni a korábbi szavakat, mentés gomb nélkül, automatikusan egy másik oldalra mentse a mostani szavakat; ha szeretném, tovább mehessek a következő szókártyára; menő fonttal. Háttérnek a saját fotóm ASCII-rajza, nagyon részletesen, kis betűmérettel. A kis widgeten is lehessen nyelvet váltani és előzményeket nézni; a nyelvet elég röviden kiírni (ENG, GER, ESP). Az előzmények és a nyelvbeállítás egy menü gomb alatt legyen. Egy gombbal lehessen meghallgatni, hogyan kell kiejteni a szót, és a kiejtés is látszódjon. A kis widgeten a szó legfelül legyen, alatta a példamondat a szó típusa helyett.",
+ "look": {
+  "level": 3,
+  "style": "Black card with dogs",
+  "idea": "A mai szó, egy koppintásra a jelentése",
+  "hero": "A szó nagy talpas betűvel",
+  "archetype": "headline",
+  "palette": "black with an ASCII drawing of the person's photo, white ink, yellow for the meaning",
+  "type": "serif for the word"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

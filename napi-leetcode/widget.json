@@ -1,0 +1,33 @@
+{
+ "skill": "73165ebf.5a911cea",
+ "harness": "1.1",
+ "name": "Napi LeetCode",
+ "prompt": "Napi LeetCode-feladat widget ugyanabban a fekete designban, mint a többi widgetem: legyen benne a feladat, és koppintásra a megoldás; be lehessen állítani, milyen programozási nyelven kérem a megoldást, és milyen kategóriákból jöjjenek a feladatok. A feladatokat és a megoldásokat is ingyenes forrásból vegye. A nagy widget legyen rendesen megtervezve, ne legyen benne sok üres hely. A korábbi feladatok előzményben legyenek elmentve, és a témák legyenek bővebbek, szerteágazva: frontend, backend, algoritmusok és több fajta dolog.",
+ "look": {
+  "level": 2,
+  "style": "Editor split",
+  "idea": "A mai feladat, alatta a megoldás szerkesztője",
+  "hero": "A feladat címe nagy sárga talpas betűvel",
+  "archetype": "headline",
+  "palette": "black ground, white ink, yellow title, blue keywords in the code",
+  "type": "serif for the title, monospaced for code"
+ },
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

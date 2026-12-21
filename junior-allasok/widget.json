@@ -1,0 +1,35 @@
+{
+ "skill": "8c08d1b6.fa9a1ae3",
+ "harness": "1.1",
+ "name": "Junior állások",
+ "prompt": "Külön widget álláskeresésre, a Tech hírek widgethez hasonlóan, kulcsszavas, ugyanilyen designnal: junior szoftverfejlesztő állások, programnyelv és beszélt nyelv alapján is szűrve; fontos, hogy távmunka-e, és hogy honnan rakták fel. Sötétkék téma, mint a képen: 'Állások' cím a találatok számával, soronként ikon csempe, cím, Távmunka címke a hellyel, technológia és nyelv, a cég és a forrás, könyvjelző; külön Szűrők oldal színes jelvényekkel. Minél több forrásból (Jobicy, Himalayas, We Work Remotely, Working Nomads, Hacker News Who is hiring, RemoteOK, 4 Day Week, Get on Board), és a szűrőben több dolgot lehessen beállítani (több technológia, pozíció, hely, forrás, munkavégzés, software developer kulcsszó, fizetés, új, mai). Fizetési sáv, ha a hirdetésben szerepel; Új jelölés; a zárolási képernyőn hány új állás jött ma. Csak szoftverfejlesztői állások (ne jogász, asszisztens stb.), és Magyarországon meghirdetett állások is. Magyar állások az Indeedről és a LinkedInről is, a saját GitHub-repóm JobSpy-feedjéből (AndorkaDominik/just). A feedből a Google Jobs, az Arbeitnow és a Remotive állásai is.",
+ "look": {
+  "level": 3,
+  "style": "Navy job cards",
+  "idea": "Friss junior távmunkák, szűrve technológia és nyelv szerint",
+  "hero": "Az állások listája, előttük a technológia csempéje",
+  "archetype": "color-coded list",
+  "palette": "navy, white ink, teal work-mode chip, blue tiles, yellow for saved",
+  "type": "default"
+ },
+ "hosts": [
+  "jobicy.com",
+  "himalayas.app",
+  "weworkremotely.com",
+  "www.workingnomads.com",
+  "hn.algolia.com",
+  "remoteok.com",
+  "raw.githubusercontent.com",
+  "www.getonbrd.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  }
+ ]
+}

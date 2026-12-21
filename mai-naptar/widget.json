@@ -1,0 +1,41 @@
+{
+ "skill": "73165ebf.d730d72b",
+ "harness": "1.1",
+ "name": "Mai naptár",
+ "prompt": "Nagyobb widget a Google Calendar mai és holnapi eseményeimmel, mellette a havi naptár. Látszódjon, melyik esemény van ma és melyik holnap, legalább 3 esemény látszódjon. A cím az esemény színében, a bazsalikom színű eseményeket ne mutassa. A folyamatban lévő esemény Most jelölést kap, és minden eseményre rá lehet bökni, hogy megnyíljon a Google Naptárban. Háttérnek a két kutyám ASCII-rajza a saját fotóimról, csak a kutyák. Ha nincs több esemény mára, egy napi motiváló idézet jelenjen meg angolul.",
+ "look": {
+  "level": 3,
+  "style": "Sky band",
+  "idea": "Mi van ma és holnap, és mi zajlik most",
+  "hero": "A havi naptár és az események listája",
+  "archetype": "color-coded list",
+  "palette": "black with an ASCII drawing of the two dogs, titles in their event colors, yellow for Most",
+  "type": "default"
+ },
+ "hosts": [
+  "www.google.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Calendar",
+  "tools": [
+   "list_events"
+  ],
+  "reads": [
+   "list_events"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  }
+ ]
+}

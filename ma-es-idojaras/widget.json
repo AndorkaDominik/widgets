@@ -1,0 +1,33 @@
+{
+ "skill": "ac03dee0.ce68d35a",
+ "harness": "1.1",
+ "name": "Ma és időjárás",
+ "prompt": "Nagyobb widget: felül balra milyen nap van, jobbra hány fok van jelenleg, egy kis időjárás ikonnal és a mai max/min hőfokkal.",
+ "look": {
+  "level": 3,
+  "style": "Sky band",
+  "idea": "Milyen nap van, és milyen most az idő",
+  "hero": "A nap neve balra, a hőfok ikonnal jobbra",
+  "archetype": "number",
+  "palette": "1 flat sky color by weather and hour, white ink, a yellow sun",
+  "type": "default"
+ },
+ "hosts": [
+  "api.open-meteo.com"
+ ],
+ "location": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "skill": "8c08d1b6.12a35b15",
+ "harness": "1.1",
+ "name": "Tech hírek",
+ "prompt": "Hírek röviden, világszerte a legfontosabbak: AI (új modellek, mit csinált vele valaki), programozási nyelvek (most a Rust nagyon trendi), szoftverfejlesztés és 3D nyomtatás. Fekete téma, mint a naptár widgetemen; a kulcsszavak színes jelvényekben, és külön oldalon tudjam állítani őket; híreket elmenthessek későbbre; legyen kedvem olvasni őket, és ne legyen nagy köz a hírek között. Legyen több kulcsszó is, például software engineering és hasonlók. Design: nagy 'Tech hírek' cím a hírek számával, nyugodt sorok színes ponttal és kulcsszóval, a legfrissebb hír kiemelve kék kártyán, bal szélén kék csíkkal; ugyanaz a fekete téma, a gombok maradjanak. Az összes hír száma is legyen kiírva.",
+ "look": {
+  "level": 3,
+  "style": "Keyword badges",
+  "idea": "A legfontosabb friss tech hírek, kulcsszó szerint",
+  "hero": "A hírek listája, mindegyik előtt a kulcsszava színes jelvényben",
+  "archetype": "color-coded list",
+  "palette": "black, white ink, a color for each keyword, yellow for saved",
+  "type": "default"
+ },
+ "hosts": [
+  "hn.algolia.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  }
+ ]
+}
